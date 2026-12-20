@@ -24,7 +24,7 @@ Example / doctest:
 # naming conventions
 # ruff: noqa: N801, N802, N803, N806, N812, N813, N815, N816, N818, N999
 # others
-# ruff: noqa: FBT001, FBT002, E501, F403, F405, F841, PLR0917, S605
+# ruff: noqa: FBT001, FBT002, E501, F403, F405, F841, PLR0917, PLW0717, RUF105, S605
 #
 # disable mypy errors
 # mypy: disable-error-code = "name-defined, attr-defined"
