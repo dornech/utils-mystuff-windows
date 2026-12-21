@@ -2,7 +2,74 @@
 
 
 
+## [v1.1.1](https://github.com/dornech/utils-mystuff-windows/releases/tag/v1.1.1)  (2026-12-21) 
+
+### Features
+
+- Template improvements and fixes - allow browser tests in GitHub Action by adding optional Chrome installer action
+(['f741241'](https://github.com/dornech/utils-mystuff-windows/commit/f74124157f7360ff51cd056e5f5533e806f5e623))
+- Template improvements - reorganize/group tests, dependency check in pre-commit
+(['bc4a77c'](https://github.com/dornech/utils-mystuff-windows/commit/bc4a77c50ac86e7502a3698df4a6fe9e624f92a3))
+
+### Bug fixes
+
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix test_version.py
+(['fde6e8c'](https://github.com/dornech/utils-mystuff-windows/commit/fde6e8c06899811cb627642faeab406652d19d7e))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0 - fix version.py
+(['67d7834'](https://github.com/dornech/utils-mystuff-windows/commit/67d783467518e9204b7b04b7e6128ae58c030bc2))
+- Adjust release-drafter.yml and draft.yml for v8 of GitHub release-drafter
+(['ef91430'](https://github.com/dornech/utils-mystuff-windows/commit/ef91430f5e85e4bf5bca0c0781d4c770e017bb44))
+- Adjustment new ruff-version (RUF105)
+(['a5df121'](https://github.com/dornech/utils-mystuff-windows/commit/a5df12113c39f69e0b46fe0d3b465bea997d8bb3))
+- Update github.com/maresb/hatch-vcs-footgun-example to version 2.0
+(['31c06df'](https://github.com/dornech/utils-mystuff-windows/commit/31c06dfb8f5c28d199c351533b7eca0934d91310))
+- Add "fetch-depth: 0" to checkout macro in GitHub Actions
+(['72afc6e'](https://github.com/dornech/utils-mystuff-windows/commit/72afc6edf0dffef1b35e9b41e596c3b59d8e8e77))
+- No testcases marked local considered in GitHub Action for build-test
+(['e293699'](https://github.com/dornech/utils-mystuff-windows/commit/e293699ad979743c1a62fa6f1191b0ecedb1c542))
+- Optimize GitHub actions resource usage, avoid especially very expensive macOS-actions
+(['f4283ec'](https://github.com/dornech/utils-mystuff-windows/commit/f4283ecbff12747c6680b07fab365fee0f7a6397))
+- Adjust minimum Python version to 3.11 and other fixes
+(['1c01271'](https://github.com/dornech/utils-mystuff-windows/commit/1c01271d714740edfcd92770c2c1ad22f821d9a5))
+- Update version.py
+(['5756c44'](https://github.com/dornech/utils-mystuff-windows/commit/5756c44337f01998e0889229430756db37f8f2c7))
+- Correct commitizen config
+(['d984ee3'](https://github.com/dornech/utils-mystuff-windows/commit/d984ee3119cace9521e41dd643ed3a7822621af0))
+
+### Testing
+
+
+### Build system
+
+- **deps**: Bump release-drafter/release-drafter from 7 to 8
+ (['9610643'](https://github.com/dornech/utils-mystuff-windows/commit/961064375b559f8452accaff21cee5fdb5307148))
+- **deps**: Bump crazy-max/ghaction-github-labeler from 6.0.0 to 7.0.0
+ (['2035e2d'](https://github.com/dornech/utils-mystuff-windows/commit/2035e2d6097b2a9fb1f7ad06c394e4f8675e3655))
+- **deps**: Fix dependabot.yml to avoid errors during execution
+ (['7cc06f3'](https://github.com/dornech/utils-mystuff-windows/commit/7cc06f308747548ab3a9c80ef249defcdd5ae4cf))
+- **deps**: Bump sigstore/gh-action-sigstore-python from 3.4.0 to 3.5.0
+ (['88c6642'](https://github.com/dornech/utils-mystuff-windows/commit/88c6642dd9b4062404fcdb0544e4c6c08068b29c))
+- **deps**: Bump actions/setup-python from 6 to 7
+ (['ca33fc2'](https://github.com/dornech/utils-mystuff-windows/commit/ca33fc289726c94c40ad931d62aa17754f7e7194))
+- **deps**: Bump actions/checkout from 6 to 7
+ (['5ff4e26'](https://github.com/dornech/utils-mystuff-windows/commit/5ff4e260dd1d4c9561677f7c785187102d3c055f))
+
+### Chores
+
+- Disable new docsig rules SIG305, SIG306 in pyproject.toml
+(['3ec5517'](https://github.com/dornech/utils-mystuff-windows/commit/3ec5517113893c18c183bbf25c7ebb710d253435))
+
 ## [v1.1.0](https://github.com/dornech/utils-mystuff-windows/releases/tag/v1.1.0)  (2026-06-18) 
+
+### Features
+
+- Switch from mkdocs and mkdocs-theme material to properdocs with theme materialx
+(['d116bc7'](https://github.com/dornech/utils-mystuff-windows/commit/d116bc7aab2f94162b1a9b8127ca0196162784f3))
+- Improve closing of files locked by an application
+(['03d7f5b'](https://github.com/dornech/utils-mystuff-windows/commit/03d7f5b82fabe9ec4b25494fc1e48d00efce374b))
+- Allow partial titles, check with timeout for successful close, add interface for Windows32API function AssocQuery to kill assigned application process
+fix: correct find_titles via ctypes by adding required decode()
+(['03d7f5b'](https://github.com/dornech/utils-mystuff-windows/commit/03d7f5b82fabe9ec4b25494fc1e48d00efce374b))
 
 ### Bug fixes
 
@@ -56,15 +123,6 @@
 - Additional GitHub action - test documentation build
 (['56ce797'](https://github.com/dornech/utils-mystuff-windows/commit/56ce7977e68d4c377902769de225418ff90fc5bc))
 
-### Features
-
-- Switch from mkdocs and mkdocs-theme material to properdocs with theme materialx
-(['d116bc7'](https://github.com/dornech/utils-mystuff-windows/commit/d116bc7aab2f94162b1a9b8127ca0196162784f3))
-- Improve closing of files locked by an application
-(['03d7f5b'](https://github.com/dornech/utils-mystuff-windows/commit/03d7f5b82fabe9ec4b25494fc1e48d00efce374b))
-- Allow partial titles, check with timeout for successful close, add interface for Windows32API function AssocQuery to kill assigned application process
-fix: correct find_titles via ctypes by adding required decode()
-(['03d7f5b'](https://github.com/dornech/utils-mystuff-windows/commit/03d7f5b82fabe9ec4b25494fc1e48d00efce374b))
 
 ## [v1.0.0](https://github.com/dornech/utils-mystuff-windows/releases/tag/v1.0.0)  (2025-10-01) 
 
